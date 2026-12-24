@@ -1,0 +1,802 @@
+[
+    {
+        "id":  1,
+        "titulo":  "Estauricossauro em disparada",
+        "especie_cena":  "Estauricossauro (espécie 01)",
+        "prompt":  "Estauricossauro correndo entre samambaias, cauda levantada, expressão alegre, chão de terra e folhas",
+        "prompt_completo":  "Estauricossauro correndo entre samambaias, cauda levantada, expressão alegre, chão de terra e folhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  2,
+        "titulo":  "Saturnália no lanche",
+        "especie_cena":  "Saturnália (espécie 02)",
+        "prompt":  "Saturnália comendo folhas baixinhas, corpo pequeno e ágil, samambaias ao redor",
+        "prompt_completo":  "Saturnália comendo folhas baixinhas, corpo pequeno e ágil, samambaias ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  3,
+        "titulo":  "Buriolestes farejando",
+        "especie_cena":  "Buriolestes (espécie 03)",
+        "prompt":  "Buriolestes cheirando uma pegada no chão, curioso, floresta de samambaias ao fundo",
+        "prompt_completo":  "Buriolestes cheirando uma pegada no chão, curioso, floresta de samambaias ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  4,
+        "titulo":  "Unaysaurus no riacho",
+        "especie_cena":  "Unaysaurus (espécie 04)",
+        "prompt":  "Unaysaurus bebendo água em um riacho calmo, pedras e plantas ao redor",
+        "prompt_completo":  "Unaysaurus bebendo água em um riacho calmo, pedras e plantas ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  5,
+        "titulo":  "Amazonossauro na floresta",
+        "especie_cena":  "Amazonossauro (espécie 05)",
+        "prompt":  "Amazonossauro caminhando entre árvores gigantes, pescoço comprido, folhas grandes",
+        "prompt_completo":  "Amazonossauro caminhando entre árvores gigantes, pescoço comprido, folhas grandes; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  6,
+        "titulo":  "Gondwanatitan entre copas",
+        "especie_cena":  "Gondwanatitan (espécie 06)",
+        "prompt":  "Gondwanatitan com o pescoço entre as copas das árvores, comendo folhas",
+        "prompt_completo":  "Gondwanatitan com o pescoço entre as copas das árvores, comendo folhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  7,
+        "titulo":  "Maxakalissauro e filhote",
+        "especie_cena":  "Maxakalissauro (espécie 07)",
+        "prompt":  "Maxakalissauro com um filhote ao lado, andando devagar, arbustos e colinas ao fundo",
+        "prompt_completo":  "Maxakalissauro com um filhote ao lado, andando devagar, arbustos e colinas ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  8,
+        "titulo":  "Picnemosauro vigiando o ninho",
+        "especie_cena":  "Picnemosauro (espécie 08)",
+        "prompt":  "Picnemosauro em pé vigiando um ninho com ovos, cerrado ao entardecer, árvores retorcidas",
+        "prompt_completo":  "Picnemosauro em pé vigiando um ninho com ovos, cerrado ao entardecer, árvores retorcidas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  9,
+        "titulo":  "Irritator pescando",
+        "especie_cena":  "Irritator (espécie 09)",
+        "prompt":  "Irritator com o focinho comprido dentro da água, peixinhos pulando, lagoa com vitórias-régias",
+        "prompt_completo":  "Irritator com o focinho comprido dentro da água, peixinhos pulando, lagoa com vitórias-régias; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  10,
+        "titulo":  "Ubirajara dançando",
+        "especie_cena":  "Ubirajara (espécie 10)",
+        "prompt":  "Ubirajara abrindo as penas dos braços em uma dança, crina nos ombros, folhas voando",
+        "prompt_completo":  "Ubirajara abrindo as penas dos braços em uma dança, crina nos ombros, folhas voando; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  11,
+        "titulo":  "Austroposeidon gigante",
+        "especie_cena":  "Austroposeidon (espécie 11)",
+        "prompt":  "Austroposeidon andando pelo cerrado, árvores pequenas para mostrar o tamanho, sol ao fundo",
+        "prompt_completo":  "Austroposeidon andando pelo cerrado, árvores pequenas para mostrar o tamanho, sol ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  12,
+        "titulo":  "Tapuiassauro comendo",
+        "especie_cena":  "Tapuiassauro (espécie 12)",
+        "prompt":  "Tapuiassauro comendo folhas altas, pescoço levantado, floresta aberta",
+        "prompt_completo":  "Tapuiassauro comendo folhas altas, pescoço levantado, floresta aberta; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  13,
+        "titulo":  "Trigonossauro em família",
+        "especie_cena":  "Trigonossauro (espécie 13)",
+        "prompt":  "Três Trigonossauros em família, um filhote no meio, colinas do Triângulo Mineiro ao fundo",
+        "prompt_completo":  "Três Trigonossauros em família, um filhote no meio, colinas do Triângulo Mineiro ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  14,
+        "titulo":  "Baurutitan no rio",
+        "especie_cena":  "Baurutitan (espécie 14)",
+        "prompt":  "Baurutitan atravessando um rio raso, água nas patas, samambaias na margem",
+        "prompt_completo":  "Baurutitan atravessando um rio raso, água nas patas, samambaias na margem; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  15,
+        "titulo":  "Tiranossauro na rocha",
+        "especie_cena":  "Tiranossauro (espécie 15)",
+        "prompt":  "Tiranossauro de pé sobre uma rocha, rugindo de forma amigável, samambaias ao redor",
+        "prompt_completo":  "Tiranossauro de pé sobre uma rocha, rugindo de forma amigável, samambaias ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  16,
+        "titulo":  "Tricerátops e flores",
+        "especie_cena":  "Tricerátops (espécie 16)",
+        "prompt":  "Tricerátops pastando flores, escudo ósseo e três chifres em destaque",
+        "prompt_completo":  "Tricerátops pastando flores, escudo ósseo e três chifres em destaque; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  17,
+        "titulo":  "Velocirraptor veloz",
+        "especie_cena":  "Velocirraptor (espécie 17)",
+        "prompt":  "Velocirraptor correndo entre folhas, penas nos braços, expressão determinada e fofa",
+        "prompt_completo":  "Velocirraptor correndo entre folhas, penas nos braços, expressão determinada e fofa; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  18,
+        "titulo":  "Estegossauro ao sol",
+        "especie_cena":  "Estegossauro (espécie 18)",
+        "prompt":  "Estegossauro com as placas das costas ao sol, sorrindo, árvores ao fundo",
+        "prompt_completo":  "Estegossauro com as placas das costas ao sol, sorrindo, árvores ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  19,
+        "titulo":  "Braquiossauro na copa",
+        "especie_cena":  "Braquiossauro (espécie 19)",
+        "prompt":  "Braquiossauro comendo folhas na copa de uma árvore alta, pescoço longo",
+        "prompt_completo":  "Braquiossauro comendo folhas na copa de uma árvore alta, pescoço longo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  20,
+        "titulo":  "Diplodoco e a cauda",
+        "especie_cena":  "Diplodoco (espécie 20)",
+        "prompt":  "Diplodoco balançando a cauda em um vale com lago, corpo comprido em primeiro plano",
+        "prompt_completo":  "Diplodoco balançando a cauda em um vale com lago, corpo comprido em primeiro plano; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  21,
+        "titulo":  "Espinossauro pescador",
+        "especie_cena":  "Espinossauro (espécie 21)",
+        "prompt":  "Espinossauro com a vela nas costas pescando em um rio, peixe pulando, capim na margem",
+        "prompt_completo":  "Espinossauro com a vela nas costas pescando em um rio, peixe pulando, capim na margem; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  22,
+        "titulo":  "Anquilossauro blindado",
+        "especie_cena":  "Anquilossauro (espécie 22)",
+        "prompt":  "Anquilossauro com armadura e cauda em formato de martelo, arbustos ao redor",
+        "prompt_completo":  "Anquilossauro com armadura e cauda em formato de martelo, arbustos ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  23,
+        "titulo":  "Parasaurolofo chamando",
+        "especie_cena":  "Parasaurolofo (espécie 23)",
+        "prompt":  "Parasaurolofo com a crista na cabeça chamando os amigos, floresta ao fundo",
+        "prompt_completo":  "Parasaurolofo com a crista na cabeça chamando os amigos, floresta ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  24,
+        "titulo":  "Alossauro no mirante",
+        "especie_cena":  "Alossauro (espécie 24)",
+        "prompt":  "Alossauro observando o vale do alto de uma rocha, vento nas folhas",
+        "prompt_completo":  "Alossauro observando o vale do alto de uma rocha, vento nas folhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  25,
+        "titulo":  "Giganotossauro nas montanhas",
+        "especie_cena":  "Giganotossauro (espécie 25)",
+        "prompt":  "Giganotossauro caminhando com montanhas ao fundo, expressão curiosa",
+        "prompt_completo":  "Giganotossauro caminhando com montanhas ao fundo, expressão curiosa; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  26,
+        "titulo":  "Ninho com ovos",
+        "especie_cena":  "Ninho",
+        "prompt":  "Ninho de gravetos com quatro ovos e samambaias ao redor, chão de terra",
+        "prompt_completo":  "Ninho de gravetos com quatro ovos e samambaias ao redor, chão de terra; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  27,
+        "titulo":  "Ovo rachando",
+        "especie_cena":  "Filhote de dinossauro",
+        "prompt":  "Ovo de dinossauro rachando com um filhote fofo aparecendo pela casca",
+        "prompt_completo":  "Ovo de dinossauro rachando com um filhote fofo aparecendo pela casca; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  28,
+        "titulo":  "Pegadas na lama",
+        "especie_cena":  "Pegadas",
+        "prompt":  "Trilha de pegadas de três dedos na lama, samambaias e pedrinhas ao redor",
+        "prompt_completo":  "Trilha de pegadas de três dedos na lama, samambaias e pedrinhas ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  29,
+        "titulo":  "Pequeno paleontólogo",
+        "especie_cena":  "Criança exploradora genérica",
+        "prompt":  "Criança exploradora genérica usando chapéu, ajoelhada com pincel e escova ao lado de um osso na terra",
+        "prompt_completo":  "Criança exploradora genérica usando chapéu, ajoelhada com pincel e escova ao lado de um osso na terra; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  30,
+        "titulo":  "Vulcão ao longe",
+        "especie_cena":  "Paisagem",
+        "prompt":  "Vulcão distante soltando fumaça leve, silhueta de dinossauros ao longe, samambaias em primeiro plano",
+        "prompt_completo":  "Vulcão distante soltando fumaça leve, silhueta de dinossauros ao longe, samambaias em primeiro plano; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  31,
+        "titulo":  "Chuva no Triássico",
+        "especie_cena":  "Paisagem",
+        "prompt":  "Chuva fina caindo sobre samambaias gigantes, poças no chão, céu com nuvens",
+        "prompt_completo":  "Chuva fina caindo sobre samambaias gigantes, poças no chão, céu com nuvens; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  32,
+        "titulo":  "Lagoa calma",
+        "especie_cena":  "Paisagem",
+        "prompt":  "Lagoa calma com peixinhos e libélulas, vitórias-régias, pedras na margem",
+        "prompt_completo":  "Lagoa calma com peixinhos e libélulas, vitórias-régias, pedras na margem; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  33,
+        "titulo":  "Floresta de coníferas",
+        "especie_cena":  "Paisagem",
+        "prompt":  "Floresta de coníferas altas e samambaias, troncos grossos, feixes de luz",
+        "prompt_completo":  "Floresta de coníferas altas e samambaias, troncos grossos, feixes de luz; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  34,
+        "titulo":  "Cerrado ao pôr do sol",
+        "especie_cena":  "Paisagem",
+        "prompt":  "Cerrado com árvores retorcidas e arbustos, sol redondo no horizonte",
+        "prompt_completo":  "Cerrado com árvores retorcidas e arbustos, sol redondo no horizonte; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  35,
+        "titulo":  "Céu noturno",
+        "especie_cena":  "Paisagem",
+        "prompt":  "Céu noturno cheio de estrelas, lua crescente e pterossauros voando ao longe",
+        "prompt_completo":  "Céu noturno cheio de estrelas, lua crescente e pterossauros voando ao longe; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  36,
+        "titulo":  "Dino dormindo",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo dormindo abraçado a um ovo, capim e flores ao redor",
+        "prompt_completo":  "Dinossauro fofo dormindo abraçado a um ovo, capim e flores ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  37,
+        "titulo":  "Banho de lama",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo tomando banho de lama, bolhas e respingos",
+        "prompt_completo":  "Dinossauro fofo tomando banho de lama, bolhas e respingos; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  38,
+        "titulo":  "Chapéu de explorador",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo usando chapéu de explorador e mochila pequena",
+        "prompt_completo":  "Dinossauro fofo usando chapéu de explorador e mochila pequena; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  39,
+        "titulo":  "Balão",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo segurando um balão, nuvens ao fundo",
+        "prompt_completo":  "Dinossauro fofo segurando um balão, nuvens ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  40,
+        "titulo":  "Lendo um livro",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo deitado lendo um livro ilustrado, samambaias ao redor",
+        "prompt_completo":  "Dinossauro fofo deitado lendo um livro ilustrado, samambaias ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  41,
+        "titulo":  "Desenhando no chão",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo desenhando com giz no chão de pedra, flores ao redor",
+        "prompt_completo":  "Dinossauro fofo desenhando com giz no chão de pedra, flores ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  42,
+        "titulo":  "Fruta gigante",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo comendo uma fruta gigante, sementes e folhas no chão",
+        "prompt_completo":  "Dinossauro fofo comendo uma fruta gigante, sementes e folhas no chão; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  43,
+        "titulo":  "Flor na boca",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo com uma flor na boca, borboletas ao redor",
+        "prompt_completo":  "Dinossauro fofo com uma flor na boca, borboletas ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  44,
+        "titulo":  "Guarda-chuva",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo com guarda-chuva na chuva, poças e nuvens",
+        "prompt_completo":  "Dinossauro fofo com guarda-chuva na chuva, poças e nuvens; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  45,
+        "titulo":  "Óculos de sol",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo com óculos de sol, praia de areia e coqueiros",
+        "prompt_completo":  "Dinossauro fofo com óculos de sol, praia de areia e coqueiros; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  46,
+        "titulo":  "Bolo de aniversário",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo com um bolo de aniversário e velinhas, guirlanda de folhas",
+        "prompt_completo":  "Dinossauro fofo com um bolo de aniversário e velinhas, guirlanda de folhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  47,
+        "titulo":  "Coroa de rei",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo com coroa de rei, capa curta, trono de pedra",
+        "prompt_completo":  "Dinossauro fofo com coroa de rei, capa curta, trono de pedra; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  48,
+        "titulo":  "Escovando os dentes",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo escovando os dentes, escova e pasta, espuma",
+        "prompt_completo":  "Dinossauro fofo escovando os dentes, escova e pasta, espuma; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  49,
+        "titulo":  "Pulando corda",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo pulando corda, expressão alegre, flores ao redor",
+        "prompt_completo":  "Dinossauro fofo pulando corda, expressão alegre, flores ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  50,
+        "titulo":  "Esconde-esconde",
+        "especie_cena":  "Cena fofa",
+        "prompt":  "Dinossauro fofo espiando atrás de uma árvore, folhas cobrindo parte do corpo",
+        "prompt_completo":  "Dinossauro fofo espiando atrás de uma árvore, folhas cobrindo parte do corpo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  51,
+        "titulo":  "Tuca acenando",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca, filhote de Estauricossauro laranja com barriga creme e crista de três penas, acenando com a pata, sorrindo, samambaias ao fundo",
+        "prompt_completo":  "Tuca, filhote de Estauricossauro laranja com barriga creme e crista de três penas, acenando com a pata, sorrindo, samambaias ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  52,
+        "titulo":  "Tuca em disparada",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca correndo com a crista de penas ao vento, poeirinha atrás, expressão alegre",
+        "prompt_completo":  "Tuca correndo com a crista de penas ao vento, poeirinha atrás, expressão alegre; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  53,
+        "titulo":  "Tuca pulando",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca pulando de um tronco, patas dobradas, expressão de alegria",
+        "prompt_completo":  "Tuca pulando de um tronco, patas dobradas, expressão de alegria; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  54,
+        "titulo":  "Tuca e a pegada de luz",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca segurando uma pegada de luz dourada com as duas patas, brilho suave ao redor",
+        "prompt_completo":  "Tuca segurando uma pegada de luz dourada com as duas patas, brilho suave ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  55,
+        "titulo":  "Tuca e o ninho",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca ao lado de um ninho com um ovo brilhante, samambaias e luz suave",
+        "prompt_completo":  "Tuca ao lado de um ninho com um ovo brilhante, samambaias e luz suave; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  56,
+        "titulo":  "Tuca e Pedrita",
+        "especie_cena":  "Tuca e Pedrita",
+        "prompt":  "Tuca ao lado de Pedrita, uma pedrinha redonda e fofa com estrelinhas de tontura ao redor",
+        "prompt_completo":  "Tuca ao lado de Pedrita, uma pedrinha redonda e fofa com estrelinhas de tontura ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  57,
+        "titulo":  "Tuca e Pulguinha",
+        "especie_cena":  "Tuca e Pulguinha",
+        "prompt":  "Tuca e Pulguinha, um grilo verde fofo com antenas, pulando juntos",
+        "prompt_completo":  "Tuca e Pulguinha, um grilo verde fofo com antenas, pulando juntos; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  58,
+        "titulo":  "Tuca e Morceguinho",
+        "especie_cena":  "Tuca e Morceguinho",
+        "prompt":  "Tuca e Morceguinho, um morcego roxo fofo, voando entre nuvens",
+        "prompt_completo":  "Tuca e Morceguinho, um morcego roxo fofo, voando entre nuvens; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  59,
+        "titulo":  "Tuca no tronco flutuante",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca em cima de um tronco flutuante em uma lagoa calma, peixinhos ao redor",
+        "prompt_completo":  "Tuca em cima de um tronco flutuante em uma lagoa calma, peixinhos ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  60,
+        "titulo":  "Tuca na Floresta das Penas",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca entre árvores altas com penas coloridas voando, samambaias no chão",
+        "prompt_completo":  "Tuca entre árvores altas com penas coloridas voando, samambaias no chão; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  61,
+        "titulo":  "Tuca no Cerrado",
+        "especie_cena":  "Tuca",
+        "prompt":  "Tuca no Cerrado ao pôr do sol, com árvores retorcidas e arbustos",
+        "prompt_completo":  "Tuca no Cerrado ao pôr do sol, com árvores retorcidas e arbustos; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  62,
+        "titulo":  "Tuca e Seu Raiz",
+        "especie_cena":  "Tuca e Seu Raiz",
+        "prompt":  "Tuca ao lado de Seu Raiz, um guardião dinossauro verde e sorridente, samambaias ao redor",
+        "prompt_completo":  "Tuca ao lado de Seu Raiz, um guardião dinossauro verde e sorridente, samambaias ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  63,
+        "titulo":  "Tuca e Dona Onda",
+        "especie_cena":  "Tuca e Dona Onda",
+        "prompt":  "Tuca ao lado de Dona Onda, uma guardiã dinossauro azul e sorridente, lagoa ao fundo",
+        "prompt_completo":  "Tuca ao lado de Dona Onda, uma guardiã dinossauro azul e sorridente, lagoa ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  64,
+        "titulo":  "Tuca e Dona Cerra",
+        "especie_cena":  "Tuca e Dona Cerra",
+        "prompt":  "Tuca ao lado de Dona Cerra, uma guardiã dinossauro laranja e sorridente, cerrado ao fundo",
+        "prompt_completo":  "Tuca ao lado de Dona Cerra, uma guardiã dinossauro laranja e sorridente, cerrado ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  65,
+        "titulo":  "Tuca e Grande Aurora",
+        "especie_cena":  "Tuca e Grande Aurora",
+        "prompt":  "Tuca comemorando com estrelas ao lado do Grande Aurora, um guardião dourado e sorridente",
+        "prompt_completo":  "Tuca comemorando com estrelas ao lado do Grande Aurora, um guardião dourado e sorridente; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  66,
+        "titulo":  "Museu",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Esqueleto de titanossauro montado em um museu, pedestal e placa sem texto",
+        "prompt_completo":  "Esqueleto de titanossauro montado em um museu, pedestal e placa sem texto; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  67,
+        "titulo":  "Dente fossilizado",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Dente fossilizado em close, textura de pedra e rachaduras",
+        "prompt_completo":  "Dente fossilizado em close, textura de pedra e rachaduras; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  68,
+        "titulo":  "Pegadas fossilizadas",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Pegadas fossilizadas em uma laje de rocha, close",
+        "prompt_completo":  "Pegadas fossilizadas em uma laje de rocha, close; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  69,
+        "titulo":  "Ferramentas",
+        "especie_cena":  "Ferramentas",
+        "prompt":  "Ferramentas de paleontólogo: pincel, escova, picareta pequena e lupa, sobre uma lona",
+        "prompt_completo":  "Ferramentas de paleontólogo: pincel, escova, picareta pequena e lupa, sobre uma lona; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  70,
+        "titulo":  "Mapa do tesouro",
+        "especie_cena":  "Ferramentas",
+        "prompt":  "Mapa do tesouro com trilha de pegadas, montanhas e rio, sem texto",
+        "prompt_completo":  "Mapa do tesouro com trilha de pegadas, montanhas e rio, sem texto; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  71,
+        "titulo":  "Bússola e caderno",
+        "especie_cena":  "Ferramentas",
+        "prompt":  "Bússola e caderno de campo abertos, lápis ao lado",
+        "prompt_completo":  "Bússola e caderno de campo abertos, lápis ao lado; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  72,
+        "titulo":  "Mochila de explorador",
+        "especie_cena":  "Ferramentas",
+        "prompt":  "Mochila de explorador aberta com lanterna e cantil sobre uma pedra",
+        "prompt_completo":  "Mochila de explorador aberta com lanterna e cantil sobre uma pedra; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  73,
+        "titulo":  "Acampamento",
+        "especie_cena":  "Ferramentas",
+        "prompt":  "Barraca de acampamento com lanterna pendurada, estrelas ao fundo",
+        "prompt_completo":  "Barraca de acampamento com lanterna pendurada, estrelas ao fundo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  74,
+        "titulo":  "Lanterna e fóssil",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Lanterna iluminando um fóssil em uma parede de rocha",
+        "prompt_completo":  "Lanterna iluminando um fóssil em uma parede de rocha; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  75,
+        "titulo":  "Crânio de tiranossauro",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Crânio de tiranossauro em exposição no museu, pedestal",
+        "prompt_completo":  "Crânio de tiranossauro em exposição no museu, pedestal; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  76,
+        "titulo":  "Costelas na rocha",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Costelas gigantes saindo da rocha, escova e pincel ao lado",
+        "prompt_completo":  "Costelas gigantes saindo da rocha, escova e pincel ao lado; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  77,
+        "titulo":  "Fóssil de folha",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Bloco de rocha com fóssil de folha, rachaduras e camadas",
+        "prompt_completo":  "Bloco de rocha com fóssil de folha, rachaduras e camadas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  78,
+        "titulo":  "Ovo fossilizado",
+        "especie_cena":  "Fóssil",
+        "prompt":  "Ovo fossilizado em um bloco de rocha, textura de pedra",
+        "prompt_completo":  "Ovo fossilizado em um bloco de rocha, textura de pedra; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  79,
+        "titulo":  "Balde e pá",
+        "especie_cena":  "Escavação",
+        "prompt":  "Balde e pá de areia na escavação, pegadas ao redor",
+        "prompt_completo":  "Balde e pá de areia na escavação, pegadas ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  80,
+        "titulo":  "Trilha até o ninho",
+        "especie_cena":  "Escavação",
+        "prompt":  "Trilha de pegadas levando até um ninho no horizonte, samambaias",
+        "prompt_completo":  "Trilha de pegadas levando até um ninho no horizonte, samambaias; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  81,
+        "titulo":  "Mandala de pegadas",
+        "especie_cena":  "Padrão",
+        "prompt":  "Mandala circular feita de pegadas de três dedos e folhas",
+        "prompt_completo":  "Mandala circular feita de pegadas de três dedos e folhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  82,
+        "titulo":  "Mandala de ovos",
+        "especie_cena":  "Padrão",
+        "prompt":  "Mandala circular de ovos, samambaias e flores",
+        "prompt_completo":  "Mandala circular de ovos, samambaias e flores; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  83,
+        "titulo":  "Padrão de dinos",
+        "especie_cena":  "Padrão",
+        "prompt":  "Padrão repetido de dinossauros fofos em linhas, para papel de parede de colorir",
+        "prompt_completo":  "Padrão repetido de dinossauros fofos em linhas, para papel de parede de colorir; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  84,
+        "titulo":  "Letras D-I-N-O",
+        "especie_cena":  "Letras",
+        "prompt":  "Letras D-I-N-O em blocos decorados com pegadas e samambaias",
+        "prompt_completo":  "Letras D-I-N-O em blocos decorados com pegadas e samambaias; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  85,
+        "titulo":  "Letras B-R-A-S-I-L",
+        "especie_cena":  "Letras",
+        "prompt":  "Letras B-R-A-S-I-L decoradas com dinossauros brasileiros e folhas",
+        "prompt_completo":  "Letras B-R-A-S-I-L decoradas com dinossauros brasileiros e folhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  86,
+        "titulo":  "Moldura de foto",
+        "especie_cena":  "Moldura",
+        "prompt":  "Moldura de foto retangular com dinossauros fofos nos cantos, sem texto",
+        "prompt_completo":  "Moldura de foto retangular com dinossauros fofos nos cantos, sem texto; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  87,
+        "titulo":  "Escamas zendoodle",
+        "especie_cena":  "Padrão",
+        "prompt":  "Padrão de escamas de dinossauro em zendoodle, formas arredondadas",
+        "prompt_completo":  "Padrão de escamas de dinossauro em zendoodle, formas arredondadas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  88,
+        "titulo":  "Samambaias",
+        "especie_cena":  "Padrão",
+        "prompt":  "Padrão de samambaias e folhas tropicais, contornos limpos",
+        "prompt_completo":  "Padrão de samambaias e folhas tropicais, contornos limpos; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  89,
+        "titulo":  "Coroa de colorir",
+        "especie_cena":  "Recortável",
+        "prompt":  "Coroa de colorir com dinossauros e pegadas, para recortar",
+        "prompt_completo":  "Coroa de colorir com dinossauros e pegadas, para recortar; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  90,
+        "titulo":  "Marcador de página",
+        "especie_cena":  "Recortável",
+        "prompt":  "Marcador de página com dinossauro fofo e pegadas, para recortar",
+        "prompt_completo":  "Marcador de página com dinossauro fofo e pegadas, para recortar; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  91,
+        "titulo":  "Bolo com dinossauros",
+        "especie_cena":  "Festa",
+        "prompt":  "Bolo de aniversário decorado com dinossauros fofos e velinhas",
+        "prompt_completo":  "Bolo de aniversário decorado com dinossauros fofos e velinhas; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  92,
+        "titulo":  "Bexigas e confetes",
+        "especie_cena":  "Festa",
+        "prompt":  "Bexigas e confetes com pegadas e dinossauros, caindo",
+        "prompt_completo":  "Bexigas e confetes com pegadas e dinossauros, caindo; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  93,
+        "titulo":  "Dinos de chapéu de festa",
+        "especie_cena":  "Festa",
+        "prompt":  "Dinossauros fofos usando chapéus de festa, confetes ao redor",
+        "prompt_completo":  "Dinossauros fofos usando chapéus de festa, confetes ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  94,
+        "titulo":  "Cartão com balão",
+        "especie_cena":  "Festa",
+        "prompt":  "Cartão com dinossauro fofo segurando um balão, sem texto",
+        "prompt_completo":  "Cartão com dinossauro fofo segurando um balão, sem texto; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  95,
+        "titulo":  "Docinhos",
+        "especie_cena":  "Festa",
+        "prompt":  "Dinossauro fofo comendo docinhos coloridos em uma mesa",
+        "prompt_completo":  "Dinossauro fofo comendo docinhos coloridos em uma mesa; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  96,
+        "titulo":  "Dino dançando",
+        "especie_cena":  "Festa",
+        "prompt":  "Dinossauro fofo dançando com notas musicais ao redor",
+        "prompt_completo":  "Dinossauro fofo dançando com notas musicais ao redor; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  97,
+        "titulo":  "Bolo e velas",
+        "especie_cena":  "Festa",
+        "prompt":  "Dinossauro fofo com bolo e velas, expressão de surpresa",
+        "prompt_completo":  "Dinossauro fofo com bolo e velas, expressão de surpresa; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  98,
+        "titulo":  "Foto de família",
+        "especie_cena":  "Festa",
+        "prompt":  "Família de dinossauros fofos posando para uma foto, moldura",
+        "prompt_completo":  "Família de dinossauros fofos posando para uma foto, moldura; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  99,
+        "titulo":  "Piquenique no vale",
+        "especie_cena":  "Festa",
+        "prompt":  "Piquenique no vale: toalha, cesta de frutas, dinossauros fofos",
+        "prompt_completo":  "Piquenique no vale: toalha, cesta de frutas, dinossauros fofos; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    },
+    {
+        "id":  100,
+        "titulo":  "Festa no vale",
+        "especie_cena":  "Festa",
+        "prompt":  "Festa no vale: lanternas, fogos de artifício, dinossauros comemorando",
+        "prompt_completo":  "Festa no vale: lanternas, fogos de artifício, dinossauros comemorando; IlustraÃ§Ã£o em linha para colorir, traÃ§o preto grosso e contÃ­nuo, Ã¡reas amplas para colorir, sem preenchimento, sem sombras, fundo branco, sem texto, A4 retrato, estilo cartum infantil para 5 a 8 anos, 100% original, sem personagens de franquias.",
+        "prompt_negativo":  "cor, sombreado, gradiente, textura realista, texto, moldura, personagens de desenhos animados, logotipos, violÃªncia, dentes assustadores"
+    }
+]
